@@ -40,3 +40,78 @@
 .read-the-docs {
   color: #888;
 }
+
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.intro {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.demo-section {
+  margin-bottom: 1.5rem;
+}
+
+.demo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.demo-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.demo-header button {
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #646cff;
+  background: transparent;
+  color: #646cff;
+}
+
+.demo-header button:hover {
+  background: #646cff22;
+}
+
+.demo-content {
+  padding: 0.5rem 0;
+}
+
+.demo-content p {
+  margin: 0;
+}
+
+.muted {
+  color: #888;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.bad-demo {
+  border-left: 4px solid #e74c3c;
+  background: #fff5f5;
+}
+
+.ghost-ticks {
+  color: #c0392b;
+  font-weight: 500;
+}
+
+.ghost-ticks strong {
+  font-size: 1.2rem;
+}

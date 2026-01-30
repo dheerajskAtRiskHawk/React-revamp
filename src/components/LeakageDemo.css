@@ -1,0 +1,22 @@
+/* LEAKAGE: Broad selectors affect every matching element in the app.
+   This .title was meant for one component, but it leaks to any element with class "title". */
+.title {
+  font-size: 1.5rem;
+  color: crimson;
+  font-weight: bold;
+}
+
+/* Generic selectors (p, div, h1) are even riskier — they affect ALL such elements. */
+.leakage-section {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #fff5f5;
+  border-radius: 6px;
+  border: 1px solid #ffcccc;
+}
+
+.leakage-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}

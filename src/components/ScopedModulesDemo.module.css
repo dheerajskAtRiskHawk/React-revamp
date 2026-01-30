@@ -1,0 +1,27 @@
+/* CSS Modules: .btn becomes a unique name (e.g. ScopedModulesDemo_btn__abc).
+   Another component can also use .btn in its own .module.css — no collision. */
+.btn {
+  padding: 0.5rem 1rem;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: darkgreen;
+}
+
+.section {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #f0fff0;
+  border-radius: 6px;
+}
+
+.section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}

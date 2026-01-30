@@ -1,0 +1,27 @@
+/* GLOBAL: This .button applies to ANY element with class "button" in the whole app.
+   If another component also uses class "button", it gets this style too → collision. */
+.button {
+  padding: 0.5rem 1rem;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: darkblue;
+}
+
+.collision-box {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
+
+.collision-box h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}

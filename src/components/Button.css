@@ -1,0 +1,12 @@
+/* Component-level file — but .btn is still a global class name. */
+.btn {
+  padding: 0.5rem 1rem;
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #535bf2;
+}

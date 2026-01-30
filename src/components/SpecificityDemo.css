@@ -1,0 +1,41 @@
+.specificity-section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.specificity-section h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.specificity-note {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.box {
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+.box-a {
+  background: #e3f2fd;
+}
+.box-b {
+  background: #fff3e0;
+}
+/* Both use .title — if another file also defines .title, order/specificity decides. */
+.title {
+  font-weight: 600;
+  color: #333;
+}
+/* Fighting specificity (bad): long selector to "win". */
+.box.box-b .title {
+  color: #e65100;
+}
+/* Last resort: !important — avoid; usually means structure needs fixing. */
+/* .title { color: red !important; } */

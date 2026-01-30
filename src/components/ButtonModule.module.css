@@ -1,0 +1,12 @@
+/* CSS Modules: this .btn is compiled to a unique name. */
+.btn {
+  padding: 0.5rem 1rem;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #1b5e20;
+}
